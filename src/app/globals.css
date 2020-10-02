@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-bg: #0f172a;
+    --color-card: #1e293b;
+    --color-border: #334155;
+    --color-text: #e2e8f0;
+    --color-muted: #94a3b8;
+  }
+
+  body {
+    @apply bg-dashboard-bg text-dashboard-text antialiased;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  * {
+    @apply border-dashboard-border;
+  }
+}
+
+@layer components {
+  .stat-card {
+    @apply rounded-xl bg-dashboard-card border border-dashboard-border p-5 transition-all duration-200 hover:border-opacity-60 hover:shadow-lg hover:shadow-black/20;
+  }
+
+  .severity-badge {
+    @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-semibold;
+  }
+
+  .table-header {
+    @apply text-left text-xs font-medium uppercase tracking-wider text-dashboard-muted;
+  }
+}
