@@ -1,3 +1,5 @@
+> **Archived** — Kept for reference. Not part of the current portfolio.
+
 # COVID-19 Data Dashboard
 
 ![Next.js](https://img.shields.io/badge/Next.js-14-black?logo=next.js)
