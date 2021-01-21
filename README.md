@@ -116,3 +116,21 @@ The dashboard uses a custom dark theme with semantic color tokens defined in `ta
 ## License
 
 MIT
+
+---
+
+## 🇫🇷 Documentation en français
+
+### Description
+**COVID-19 Data Dashboard** est un tableau de bord interactif de statistiques sur la pandémie, construit avec Next.js, TypeScript, Tailwind CSS et Recharts. Il affiche les tendances mondiales, les comparaisons par pays, la progression de la vaccination et des indicateurs de gravité codés par couleur. Les données sont simulées à des fins de démonstration.
+
+### Installation
+```bash
+git clone https://github.com/idirdev/covid-data-dashboard.git
+cd covid-data-dashboard
+npm install
+npm run dev
+```
+
+### Utilisation
+Ouvrez [http://localhost:3000](http://localhost:3000) dans votre navigateur. Pour une build de production : `npm run build && npm start`.
